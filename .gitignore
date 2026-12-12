@@ -8,6 +8,12 @@ __pycache__/
 
 # Distribution / packaging
 .Python
+.venv/
+bin/
+obj/
+.vs/
+*.rnp~
+*.bak
 build/
 develop-eggs/
 dist/
