@@ -1,0 +1,28 @@
+test_added_object (test_quest.Tests) ... ok
+test_backup_failure (test_quest.Tests) ... ok
+test_bad_json (test_quest.Tests) ... ok
+test_bad_properties (test_quest.Tests) ... ok
+test_canonical (test_quest.Tests) ... ok
+test_dirty (test_quest.Tests) ... ok
+test_duplicate_id (test_quest.Tests) ... ok
+test_duplicate_property_guids (test_quest.Tests) ... ok
+test_filter_and_fallback (test_quest.Tests) ... ok
+test_idempotence (test_quest.Tests) ... ok
+test_incomplete_report (test_quest.Tests) ... ok
+test_invalid_schema_with_new_hash (test_quest.Tests) ... ok
+test_localized_wall (test_quest.Tests) ... ok
+test_manual_change (test_quest.Tests) ... ok
+test_missing_encryption_registration (test_quest.Tests) ... ok
+test_missing_file (test_quest.Tests) ... ok
+test_no_security (test_quest.Tests) ... ok
+test_real_rnp_backup_and_tamper (test_quest.Tests) ... ok
+test_reference (test_quest.Tests) ... ok
+test_removed_object (test_quest.Tests) ... ok
+test_rollback (test_quest.Tests) ... ok
+test_tamper (test_quest.Tests) ... ok
+test_unassigned_kind (test_quest.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.948s
+
+OK
